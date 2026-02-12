@@ -1,0 +1,1 @@
+import Navbar from './Navbar'; import Hero from './Hero'; import Plans from './Plans'; function App() { return ( <div className="min-h-screen bg-[#0a0a0a]"> <Navbar /> <Hero /> <Plans /> <footer className="py-8 text-center text-gray-500 text-sm border-t border-gray-800 mt-20"> <p>BEM FIT ACADEMIA • ITAPIPOCA-CE</p> </footer> </div> ); } export default App;
